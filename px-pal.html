@@ -387,7 +387,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 1
 
     <div class="ov-grid">
       <div class="ov-card ov-slot1" onclick="switchTab('ask')"><span class="ov-tag">Start here</span><span class="ov-name">Ask anything</span><span class="ov-desc">Plain-language questions PAL answers, with examples to copy.</span></div>
-      <div class="ov-card ov-slot2" onclick="switchTab('commands')"><span class="ov-tag">Named jobs</span><span class="ov-name">Commands</span><span class="ov-desc">Reports, Meta analysis, funnel analysis, tracking watch and performance watch. What to type and what comes back.</span></div>
+      <div class="ov-card ov-slot2" onclick="switchTab('commands')"><span class="ov-tag">Named jobs</span><span class="ov-name">Commands</span><span class="ov-desc">Reports, Meta analysis, funnel analysis, win rate, tracking watch and performance watch. What to type and what comes back.</span></div>
       <div class="ov-card ov-slot3" onclick="switchTab('reads')"><span class="ov-tag">Sources</span><span class="ov-name">What it reads</span><span class="ov-desc">Meta, the CRM, ClickUp, Drive, Slack and the playbooks, and the limits of each.</span></div>
       <div class="ov-card ov-slot4" onclick="switchTab('approvals')"><span class="ov-tag">Writes</span><span class="ov-name">Changes and approvals</span><span class="ov-desc">What PAL can change, and why nothing happens until an approver ticks it.</span></div>
       <div class="ov-card ov-slot5" onclick="switchTab('teach')"><span class="ov-tag">Learning</span><span class="ov-name">Teaching PAL</span><span class="ov-desc">How a correction becomes a saved lesson, and how report preferences stick.</span></div>
@@ -485,6 +485,9 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 1
       <div class="card"><div class="card-title slot2">Funnel analysis</div>
         <p class="cmd"><code>@PAL funnel analysis &lt;client&gt;</code></p>
         <ul class="info-list"><li>Walks the 11 funnel stages for the last 28 days against the period before</li><li>Names the constraint and writes the handover: evidence, likely cause, next action, success metric, review date</li><li>Add <code>56d</code> or <code>90d</code> for a longer window</li><li>Under a minute</li></ul></div>
+      <div class="card"><div class="card-title slot2">Win rate and winning ads</div>
+        <p class="cmd"><code>@PAL win rate &lt;client&gt;</code> or <code>@PAL winning ads &lt;client&gt;</code></p>
+        <ul class="info-list"><li>Of the packs launched in the last 90 days, how many won, by pack and by hook, with the winning ads and their post links</li><li>A hook wins when it ran 7 days or more within KPI. A pack wins when any one hook wins. Undecided packs are left out</li><li>Needs a Target CPL in the client's Funnel KPIs tab, or tell PAL the KPI</li><li>Add <code>30d</code>, <code>60d</code> or <code>180d</code> for another window. 2 to 3 minutes</li></ul></div>
       <div class="card"><div class="card-title slot2">Command list</div>
         <p class="cmd"><code>@PAL commands</code> or <code>@PAL help</code></p>
         <ul class="info-list"><li>PAL replies with every command it has, grouped: ask anything, client reports, analysis, watches</li><li>Instant, and it costs nothing: the list is sent without a model call</li></ul></div>
